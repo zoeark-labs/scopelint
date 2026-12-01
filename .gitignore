@@ -1,0 +1,8 @@
+node_modules/
+.scopelint/
+.env
+.env.*
+.DS_Store
+*.tgz
+.claude/
+.cursor/hooks.json

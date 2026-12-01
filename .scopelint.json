@@ -1,0 +1,57 @@
+{
+  "maxFilesWarning": 12,
+  "maxTokensWarning": 25000,
+  "ignore": [
+    "node_modules/**",
+    ".git/**",
+    "dist/**",
+    "build/**",
+    "*.lock",
+    "*.png",
+    "*.jpg",
+    "*.svg"
+  ],
+  "domains": {},
+  "coachingRules": [
+    {
+      "intent": "security|audit|vulnerability",
+      "label": "Security audit",
+      "questions": [
+        "Which surfaces handle auth, sessions, or secrets (API routes, middleware, env)?",
+        "Are you auditing a specific threat model (injection, XSS, SSRF) or a full pass?",
+        "Should test fixtures and generated code be excluded from scope?"
+      ],
+      "promptTemplate": "Audit @{domain} for authentication, authorization, and session vulnerabilities"
+    },
+    {
+      "intent": "refactor|clean|rewrite",
+      "label": "Refactor / cleanup",
+      "questions": [
+        "What is the single outcome: readability, dead-code removal, or API shape?",
+        "Which module or layer must stay behavior-identical (no functional changes)?",
+        "Is there a file count or token budget you want to stay under?"
+      ],
+      "promptTemplate": "Refactor @{domain} for clarity and consistency without changing behavior"
+    },
+    {
+      "intent": "bug|fix|error|debug",
+      "label": "Bug fix / debug",
+      "questions": [
+        "What is the reproducible symptom (error message, stack trace, user flow)?",
+        "Which layer is most likely at fault (UI, API, data, config)?",
+        "Do you already have a minimal file or test that isolates the failure?"
+      ],
+      "promptTemplate": "Debug and fix the issue in @{domain}; explain root cause and minimal fix"
+    },
+    {
+      "intent": "optimize|performance|slow",
+      "label": "Performance optimization",
+      "questions": [
+        "What metric is slow (cold start, hot path, build, DB query)?",
+        "Do you have a profile or benchmark, or is this exploratory?",
+        "Should changes avoid altering public APIs or bundle size limits?"
+      ],
+      "promptTemplate": "Optimize @{domain} for performance; propose measured before/after approach"
+    }
+  ]
+}

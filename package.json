@@ -1,0 +1,41 @@
+{
+  "name": "scopelint",
+  "version": "1.0.4",
+  "description": "Zero-token pre-flight blast-radius scoping, Flight Recorder, and searchable prompt history for AI coding agents.",
+  "author": "Zoeark LLC",
+  "homepage": "https://linkedin.com/company/zoearklabs",
+  "license": "MIT",
+  "keywords": [
+    "scopelint",
+    "cursor",
+    "claude-code",
+    "grok-build",
+    "ai",
+    "llm",
+    "tokens",
+    "linter",
+    "cli",
+    "ai-agents",
+    "zero-dependencies"
+  ],
+  "bin": {
+    "scopelint": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zoeark-labs/scopelint.git"
+  },
+  "homepage": "https://github.com/zoeark-labs/scopelint#readme",
+  "bugs": {
+    "url": "https://github.com/zoeark-labs/scopelint/issues"
+  }
+}
